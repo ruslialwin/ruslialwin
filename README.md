@@ -23,8 +23,8 @@ Here are some ideas to get you started:
       </a>
     </td>
     <td valign="top">
-      <a href="https://github-stats-extended.vercel.app/api?username=ruslialwin&rank_icon=github&show_icons=true&include_all_commits=true&theme=maroongold">
-        <img src="https://github-stats-extended.vercel.app/api?username=ruslialwin&rank_icon=github&show_icons=true&include_all_commits=true&theme=maroongold" />
+      <a href="https://github-stats-extended.vercel.app/api?username=ruslialwin&rank_icon=github&show_icons=true&include_all_commits=true&count_private=true&theme=maroongold">
+        <img src="https://github-stats-extended.vercel.app/api?username=ruslialwin&rank_icon=github&show_icons=true&include_all_commits=true&count_private=true&theme=maroongold" />
       </a>
     </td>
   </tr>
